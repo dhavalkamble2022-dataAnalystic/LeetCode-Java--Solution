@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0503-next-greater-element-ii](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0525-contiguous-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0409-longest-palindrome) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Quicksort
 |  |
@@ -241,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0387-first-unique-character-in-a-string) |
 ## Greedy
@@ -275,9 +280,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/dhavalkamble2022-dataAnalystic/LeetCode-Java--Solution/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
